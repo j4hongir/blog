@@ -11,6 +11,7 @@
             <a href="{{ href }}"{% if current_url and current_url is starting_with(href) %} aria-current="page"{% endif %}>{{ link.text }}</a>
             {% endfor %}
         </nav>
+        {% if config.extra.gtranslate.enabled | default(value=false) %}{% include "language-switch.html" %}{% endif %}
         {{ macros::theme_button() }}
     </header>
     <main id="content" tabindex="-1">{% block content %}{% endblock content %}</main>

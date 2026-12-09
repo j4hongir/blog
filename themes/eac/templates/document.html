@@ -69,6 +69,7 @@
 <body data-copy-code="{{ config.extra.features.copy_code_button | default(value=false) }}" data-smooth-scroll="{{ config.extra.features.smooth_scroll | default(value=false) }}">
     <a class="skip-link" href="#content">К содержанию</a>
     {% block body %}{% endblock body %}
+    {% if config.extra.gtranslate.enabled | default(value=false) %}<script defer src="{{ get_url(path='translate.js', cachebust=true) }}"></script>{% endif %}
     {% block scripts %}{% endblock scripts %}
 </body>
 </html>

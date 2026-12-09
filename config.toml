@@ -108,3 +108,7 @@ text = '2026 | Jahongir Ahmadaliev | <a href="https://creativecommons.org/licens
 copy_code_button = true
 reading_progress_bar = true
 smooth_scroll = true
+
+# Trial: on-page automatic RU/EN translation.
+[extra.gtranslate]
+enabled = true

@@ -77,3 +77,13 @@ ZOLA_BINARY=zola python3 tests/check_features.py
 0.16.9 `katex.min.js`, `auto-render.min.js` в каталог `KATEX_FIXTURE_DIR`.
 Тест сам запускает и останавливает локальный сервер. GitHub API подменяется
 содержимым локальных submodules; отдельно тестируются пустые ответы и ошибки.
+
+## Пробный перевод RU / EN
+
+`[extra.gtranslate] enabled = true` подключает GTranslate Free: перевод в браузере,
+без английских URL и без изменения Markdown. Внешний скрипт загружается с
+`cdn.gtranslate.net`; английский текст обрабатывается сторонним сервисом.
+Автовыбор языка выключен; выбор пользователя запоминает GTranslate.
+Даты, код, команды, формулы и блок Giscus исключены; PDF и изображения остаются оригинальными.
+Для отключения установите `enabled = false`, выполните
+`python3 scripts/sync_submodule_styles.py` и пересоберите сайт.
